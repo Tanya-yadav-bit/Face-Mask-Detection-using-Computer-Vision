@@ -191,6 +191,3 @@ B.Tech CSE (AI & ML) | KIET Group of Institutions
 
 ---
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
