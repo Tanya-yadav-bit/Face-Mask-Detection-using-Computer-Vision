@@ -37,7 +37,7 @@ Face-Mask-Detection-using-Computer-Vision/
 | Classes | With Mask, Without Mask |
 | Type | Binary Classification |
 | Format | Image files (JPG/PNG) |
-| Augmentation | Applied (flip, rotation, zoom, brightness) |
+| Augmentation | Applied (flip, rotation,resized) |
 
 ---
 
@@ -48,7 +48,7 @@ Raw Images
     │
     ▼
 Data Augmentation
-(flip, rotate, zoom, brightness)
+(flip, rotate, resized)
     │
     ▼
 Feature Extraction
@@ -131,11 +131,6 @@ pip install -r requirements.txt
 jupyter notebook face_mask_detection.ipynb
 ```
 
-Or open directly in **Google Colab:**
-
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/)
-
----
 
 ## 📦 Requirements
 
